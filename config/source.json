@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/source-config/v1.schema.json",
+  "slug": "ekz-einsiedeln",
+  "name": "EKZ Einsiedeln AG",
+  "country": "CH",
+  "website": "https://www.ekz.ch",
+  "vse_id": "CH10991012345",
+  "elcom_id": 838,
+  "tariffs": [
+    {
+      "name": "tariffs-2026-2027",
+      "url": "https://www.ekz.ch/dam/ekz/privatkunden/strom/tarife-und-agb/tarife_ekz_einsiedeln.json"
+    }
+  ],
+  "prices": [
+    {
+      "id": "electricity-dynamic",
+      "name": "EKZ Energie Dynamisch",
+      "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=electricity_dynamic",
+      "note": "From prices.dynamic.url in the yearly file."
+    },
+    {
+      "id": "grid-400d",
+      "name": "EKZ Netz 400D Einsiedeln including fees",
+      "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400D_inclFees_E",
+      "note": "From prices.dynamic.url in the yearly file."
+    }
+  ]
+}

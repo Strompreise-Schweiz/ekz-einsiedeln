@@ -1,0 +1,40 @@
+{
+  "$comment": "Stable entry point for this utility. Every path under data/ is also served under site. Start with products: the default product is what a household pays without choosing anything.",
+  "organization": "EKZ Einsiedeln AG",
+  "slug": "ekz-einsiedeln",
+  "vse_id": "CH10991012345",
+  "elcom_id": 838,
+  "website": "https://www.ekz.ch",
+  "license": null,
+  "repository": "https://github.com/Strompreise-Schweiz/ekz-einsiedeln",
+  "site": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/",
+  "checks": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/checks.json",
+  "products": [],
+  "tariffs": {
+    "current": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/tariffs/current.json",
+    "years": {
+      "2026": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/tariffs/2026.json",
+      "2027": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/tariffs/2027.json"
+    },
+    "days": [
+      {
+        "tariff": "electricity-ekz-energie-dynamisch",
+        "name": "EKZ Energie Dynamisch",
+        "years": [
+          2026
+        ],
+        "latest": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/tariffs/current/electricity-ekz-energie-dynamisch.json",
+        "archive": "https://raw.githubusercontent.com/Strompreise-Schweiz/ekz-einsiedeln/main/data/tariffs/{year}/electricity-ekz-energie-dynamisch/{date}.json"
+      },
+      {
+        "tariff": "grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7",
+        "name": "EKZ Netz 400D + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
+        "years": [
+          2026
+        ],
+        "latest": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/tariffs/current/grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7.json",
+        "archive": "https://raw.githubusercontent.com/Strompreise-Schweiz/ekz-einsiedeln/main/data/tariffs/{year}/grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7/{date}.json"
+      }
+    ]
+  }
+}
