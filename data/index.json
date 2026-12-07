@@ -9,7 +9,21 @@
   "repository": "https://github.com/Strompreise-Schweiz/ekz-einsiedeln",
   "site": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/",
   "checks": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/checks.json",
-  "products": [],
+  "products": [
+    {
+      "id": "standard",
+      "name": "EKZ Energie Erneuerbar + EKZ Netz 400ST + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
+      "default": [
+        2026,
+        2027
+      ],
+      "years": {
+        "2026": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/products/standard/2026.json",
+        "2027": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/products/standard/2027.json"
+      },
+      "days": null
+    }
+  ],
   "tariffs": {
     "current": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/tariffs/current.json",
     "years": {

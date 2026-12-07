@@ -4,7 +4,7 @@
   "slug": "ekz-einsiedeln",
   "summary": {
     "errors": 0,
-    "warnings": 12,
+    "warnings": 10,
     "accepted": 0,
     "incompleteDays": 1
   },
@@ -73,35 +73,39 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ekz-netz-400l-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EKZ Netz 400L + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ekz-netz-400ls-sdl-stromreserve-solidarisierte-kosten-bundes-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EKZ Netz 400LS + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ekz-netz-16l-sdl-stromreserve-solidarisierte-kosten-bundesab-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EKZ Netz 16L + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ekz-netz-16ls-sdl-stromreserve-solidarisierte-kosten-bundesa-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EKZ Netz 16LS + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "3 tariffs share regional_fees / Gemeinde- und Kantonalabgaben / no voltage level / Privat- und Geschäftskunden, sofern zutreffend / 2026-01-01"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "3 tariffs share regional_fees / Gemeinde- und Kantonalabgaben / no voltage level / Privat- und Geschäftskunden, sofern zutreffend / 2026-01-01",
+          "owner": "none"
         }
       ],
       "excluded": [],
@@ -139,35 +143,39 @@
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ekz-netz-400l-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EKZ Netz 400L + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ekz-netz-400ls-sdl-stromreserve-solidarisierte-kosten-bundes-ne7",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EKZ Netz 400LS + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ekz-netz-16l-sdl-stromreserve-solidarisierte-kosten-bundesab-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EKZ Netz 16L + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben"
         },
         {
           "severity": "warning",
           "code": "multilevel_with_single_price",
           "tariff": "grid-ekz-netz-16ls-sdl-stromreserve-solidarisierte-kosten-bundesa-ne5",
-          "message": "only one price level: should this be constant?"
+          "message": "only one price level: should this be constant?",
+          "owner": "none",
+          "tariffName": "EKZ Netz 16LS + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben"
         },
         {
           "severity": "warning",
           "code": "indistinguishable_tariffs",
-          "message": "3 tariffs share regional_fees / Gemeinde- und Kantonalabgaben / no voltage level / Privat- und Geschäftskunden, sofern zutreffend / 2027-01-01"
-        },
-        {
-          "severity": "warning",
-          "code": "no_default_product",
-          "message": "no product is marked default: which product does a household get without choosing?"
+          "message": "3 tariffs share regional_fees / Gemeinde- und Kantonalabgaben / no voltage level / Privat- und Geschäftskunden, sofern zutreffend / 2027-01-01",
+          "owner": "none"
         }
       ],
       "excluded": [],
@@ -225,5 +233,36 @@
       "withoutTariff": []
     }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "standard",
+      "year": 2026,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "ZH: 2 tariffs named Gemeinde- und Kantonalabgaben (regional-fees-gemeinde-und-kantonalabgaben-fae13a, regional-fees-gemeinde-und-kantonalabgaben-fd49ff), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    },
+    {
+      "id": "standard",
+      "year": 2027,
+      "default": true,
+      "missing": [
+        "metering"
+      ],
+      "dynamic": [],
+      "days": 0,
+      "incomplete": [],
+      "notes": [
+        "ZH: 2 tariffs named Gemeinde- und Kantonalabgaben (regional-fees-gemeinde-und-kantonalabgaben-fae13a, regional-fees-gemeinde-und-kantonalabgaben-fd49ff), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
+        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
+      ]
+    }
+  ]
 }
