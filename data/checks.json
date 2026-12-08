@@ -1,5 +1,5 @@
 {
-  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE conformance does not block anything.",
+  "$comment": "What is wrong with the data of this utility. Errors block a year, warnings and accepted issues do not. Information on the VSE and SmartGridready conformance does not block anything.",
   "utility": "EKZ Einsiedeln AG",
   "slug": "ekz-einsiedeln",
   "summary": {
@@ -11,6 +11,10 @@
   "vseDefinitions": {
     "1.0.0": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.0.yaml",
     "1.0.1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/vse/ch-electricity-tariffs-openapi-1.0.1.yaml"
+  },
+  "smartgridreadyDefinitions": {
+    "v1": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/smartgridready/dynamic_tariff_vse_openapi_v1.yaml",
+    "v2": "https://raw.githubusercontent.com/Strompreise-Schweiz/tariff-core/main/schemas/smartgridready/dynamic_tariff_vse_openapi_v2.yaml"
   },
   "sources": {
     "tariffs": [
@@ -50,7 +54,33 @@
         "enabled": true,
         "days": 6,
         "first": "2026-12-04",
-        "last": "2026-12-09"
+        "last": "2026-12-09",
+        "smartgridready": {
+          "v1": {
+            "valid": 6,
+            "invalid": 0,
+            "latest": {
+              "valid": true,
+              "errors": 0,
+              "summary": []
+            }
+          },
+          "v2": {
+            "valid": 0,
+            "invalid": 6,
+            "latest": {
+              "valid": false,
+              "errors": 97,
+              "summary": [
+                {
+                  "path": "prices/*/electricity",
+                  "message": "must be object",
+                  "count": 97
+                }
+              ]
+            }
+          }
+        }
       },
       {
         "id": "grid-400d",
@@ -58,7 +88,33 @@
         "enabled": true,
         "days": 5,
         "first": "2026-12-04",
-        "last": "2026-12-08"
+        "last": "2026-12-08",
+        "smartgridready": {
+          "v1": {
+            "valid": 5,
+            "invalid": 0,
+            "latest": {
+              "valid": true,
+              "errors": 0,
+              "summary": []
+            }
+          },
+          "v2": {
+            "valid": 0,
+            "invalid": 5,
+            "latest": {
+              "valid": false,
+              "errors": 96,
+              "summary": [
+                {
+                  "path": "prices/*/grid",
+                  "message": "must be object",
+                  "count": 96
+                }
+              ]
+            }
+          }
+        }
       }
     ]
   },
@@ -220,6 +276,7 @@
           ]
         }
       ],
+      "notes": [],
       "withoutTariff": []
     },
     {
@@ -230,6 +287,7 @@
       ],
       "days": 5,
       "incomplete": [],
+      "notes": [],
       "withoutTariff": []
     }
   ],
