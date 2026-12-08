@@ -1,5 +1,5 @@
 {
-  "$comment": "Stable entry point for this utility. Every path under data/ is also served under site. Start with products: the default product is what a household pays without choosing anything.",
+  "$comment": "Stable entry point for this utility. Every path under data/ is also served under site. Start with tariffs: basicSupply of a yearly file names the tariffs of a household in the basic supply.",
   "organization": "EKZ Einsiedeln AG",
   "slug": "ekz-einsiedeln",
   "vse_id": "CH10991012345",
@@ -9,21 +9,6 @@
   "repository": "https://github.com/Strompreise-Schweiz/ekz-einsiedeln",
   "site": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/",
   "checks": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/checks.json",
-  "products": [
-    {
-      "id": "standard",
-      "name": "EKZ Energie Erneuerbar + EKZ Netz 400ST + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
-      "default": [
-        2026,
-        2027
-      ],
-      "years": {
-        "2026": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/products/standard/2026.json",
-        "2027": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/products/standard/2027.json"
-      },
-      "days": null
-    }
-  ],
   "tariffs": {
     "current": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/tariffs/current.json",
     "years": {

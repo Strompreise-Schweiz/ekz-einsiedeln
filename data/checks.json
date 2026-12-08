@@ -165,6 +165,27 @@
         }
       ],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-ekz-energie-erneuerbar",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-ekz-netz-400st-sdl-stromreserve-solidarisierte-kosten-bundes-ne7",
+          "from": "utility"
+        },
+        "metering": {
+          "tariff": "metering-messung-direkt-netzebene-7",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-gemeinde-und-kantonalabgaben-fae13a",
+            "regional-fees-gemeinde-und-kantonalabgaben-feae2d"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -235,6 +256,27 @@
         }
       ],
       "excluded": [],
+      "basicSupply": {
+        "electricity": {
+          "tariff": "electricity-ekz-energie-erneuerbar",
+          "from": "utility"
+        },
+        "grid": {
+          "tariff": "grid-ekz-netz-400st-sdl-stromreserve-solidarisierte-kosten-bundes-ne7",
+          "from": "utility"
+        },
+        "metering": {
+          "tariff": "metering-messung-direkt-netzebene-7",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-gemeinde-und-kantonalabgaben-fae13a",
+            "regional-fees-gemeinde-und-kantonalabgaben-feae2d"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -289,36 +331,6 @@
       "incomplete": [],
       "notes": [],
       "withoutTariff": []
-    }
-  ],
-  "products": [
-    {
-      "id": "standard",
-      "year": 2026,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
-    },
-    {
-      "id": "standard",
-      "year": 2027,
-      "default": true,
-      "missing": [
-        "metering"
-      ],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": [
-        "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
-      ]
     }
   ]
 }
