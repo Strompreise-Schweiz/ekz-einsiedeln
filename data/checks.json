@@ -303,7 +303,6 @@
       "days": 0,
       "incomplete": [],
       "notes": [
-        "ZH: 2 tariffs named Gemeinde- und Kantonalabgaben (regional-fees-gemeinde-und-kantonalabgaben-fae13a, regional-fees-gemeinde-und-kantonalabgaben-fd49ff), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
         "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
       ]
     },
@@ -318,7 +317,6 @@
       "days": 0,
       "incomplete": [],
       "notes": [
-        "ZH: 2 tariffs named Gemeinde- und Kantonalabgaben (regional-fees-gemeinde-und-kantonalabgaben-fae13a, regional-fees-gemeinde-und-kantonalabgaben-fd49ff), usually variants of one fee: mark those a household does not pay with regionalFees.optional",
         "metering is not in the total: several tariffs fit, add the one that applies from components.metering.options"
       ]
     }
