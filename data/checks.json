@@ -48,17 +48,17 @@
         "id": "electricity-dynamic",
         "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=electricity_dynamic",
         "enabled": true,
-        "days": 5,
+        "days": 6,
         "first": "2026-12-04",
-        "last": "2026-12-08"
+        "last": "2026-12-09"
       },
       {
         "id": "grid-400d",
         "url": "https://api.tariffs.ekz.ch/v1/tariffs?tariff_name=grid_400D_inclFees_E",
         "enabled": true,
-        "days": 4,
+        "days": 5,
         "first": "2026-12-04",
-        "last": "2026-12-07"
+        "last": "2026-12-08"
       }
     ]
   },
@@ -211,10 +211,10 @@
         "2026/electricity-ekz-energie-dynamisch",
         "2027/electricity-ekz-energie-dynamisch"
       ],
-      "days": 5,
+      "days": 6,
       "incomplete": [
         {
-          "date": "2026-12-08",
+          "date": "2026-12-09",
           "issues": [
             "96 of 96 intervals have no price per kWh"
           ]
@@ -228,7 +228,7 @@
         "2026/grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7",
         "2027/grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7"
       ],
-      "days": 4,
+      "days": 5,
       "incomplete": [],
       "withoutTariff": []
     }
