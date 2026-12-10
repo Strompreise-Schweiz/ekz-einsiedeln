@@ -165,27 +165,24 @@
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-ekz-energie-erneuerbar",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-ekz-netz-400st-sdl-stromreserve-solidarisierte-kosten-bundes-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-messung-direkt-netzebene-7",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "EKZ Energie Erneuerbar + EKZ Netz 400ST + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-ekz-energie-erneuerbar",
+          "grid": "grid-ekz-netz-400st-sdl-stromreserve-solidarisierte-kosten-bundes-ne7",
+          "metering": "metering-messung-direkt-netzebene-7",
+          "regionalFees": [
             "regional-fees-gemeinde-und-kantonalabgaben-fae13a",
             "regional-fees-gemeinde-und-kantonalabgaben-feae2d"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -256,27 +253,24 @@
         }
       ],
       "excluded": [],
-      "basicSupply": {
-        "electricity": {
-          "tariff": "electricity-ekz-energie-erneuerbar",
-          "from": "utility"
-        },
-        "grid": {
-          "tariff": "grid-ekz-netz-400st-sdl-stromreserve-solidarisierte-kosten-bundes-ne7",
-          "from": "utility"
-        },
-        "metering": {
-          "tariff": "metering-messung-direkt-netzebene-7",
-          "from": "project"
-        },
-        "regionalFees": {
-          "tariffs": [
+      "customerGroups": [
+        {
+          "id": "standard",
+          "name": "EKZ Energie Erneuerbar + EKZ Netz 400ST + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
+          "basis": "standardBasegroup",
+          "electricity": "electricity-ekz-energie-erneuerbar",
+          "grid": "grid-ekz-netz-400st-sdl-stromreserve-solidarisierte-kosten-bundes-ne7",
+          "metering": "metering-messung-direkt-netzebene-7",
+          "regionalFees": [
             "regional-fees-gemeinde-und-kantonalabgaben-fae13a",
             "regional-fees-gemeinde-und-kantonalabgaben-feae2d"
           ],
-          "from": "project"
+          "derived": [
+            "metering",
+            "regionalFees"
+          ]
         }
-      },
+      ],
       "vse": {
         "1.0.0": {
           "valid": false,

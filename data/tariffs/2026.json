@@ -3,11 +3,11 @@
   "dsoName": "EKZ Einsiedeln",
   "dsoNumber": 10991012345,
   "_meta": {
-    "schemaVersion": "5.0",
+    "schemaVersion": "6.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "10.0.0",
+      "version": "11.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2026,
@@ -21,27 +21,6 @@
     ],
     "repairs": [],
     "corrections": []
-  },
-  "basicSupply": {
-    "electricity": {
-      "tariff": "electricity-ekz-energie-erneuerbar",
-      "from": "utility"
-    },
-    "grid": {
-      "tariff": "grid-ekz-netz-400st-sdl-stromreserve-solidarisierte-kosten-bundes-ne7",
-      "from": "utility"
-    },
-    "metering": {
-      "tariff": "metering-messung-direkt-netzebene-7",
-      "from": "project"
-    },
-    "regionalFees": {
-      "tariffs": [
-        "regional-fees-gemeinde-und-kantonalabgaben-fae13a",
-        "regional-fees-gemeinde-und-kantonalabgaben-feae2d"
-      ],
-      "from": "project"
-    }
   },
   "tariffs": [
     {
@@ -1099,5 +1078,22 @@
       "id": "regional-fees-gemeinde-und-kantonalabgaben-fd49ff"
     }
   ],
-  "products": []
+  "customerGroups": [
+    {
+      "id": "standard",
+      "name": "EKZ Energie Erneuerbar + EKZ Netz 400ST + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
+      "basis": "standardBasegroup",
+      "electricity": "electricity-ekz-energie-erneuerbar",
+      "grid": "grid-ekz-netz-400st-sdl-stromreserve-solidarisierte-kosten-bundes-ne7",
+      "metering": "metering-messung-direkt-netzebene-7",
+      "regionalFees": [
+        "regional-fees-gemeinde-und-kantonalabgaben-fae13a",
+        "regional-fees-gemeinde-und-kantonalabgaben-feae2d"
+      ],
+      "derived": [
+        "metering",
+        "regionalFees"
+      ]
+    }
+  ]
 }
