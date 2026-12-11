@@ -35,5 +35,43 @@
         "archive": "https://raw.githubusercontent.com/Strompreise-Schweiz/ekz-einsiedeln/main/data/tariffs/{year}/grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7/{date}.json"
       }
     ]
-  }
+  },
+  "publications": [
+    {
+      "source": "electricity-dynamic",
+      "name": "EKZ Energie Dynamisch",
+      "tariffs": [
+        "electricity-ekz-energie-dynamisch"
+      ],
+      "days": 1,
+      "window_days": 30,
+      "usual_lead_minutes": -842,
+      "latest_lead_minutes": -842,
+      "last": {
+        "date": "2026-12-11",
+        "published_at": "2026-12-11T14:02:28+01:00",
+        "basis": "utility",
+        "lead_minutes": -842
+      },
+      "log": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/sources/days/electricity-dynamic/publications.json"
+    },
+    {
+      "source": "grid-400d",
+      "name": "EKZ Netz 400D Einsiedeln including fees",
+      "tariffs": [
+        "grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7"
+      ],
+      "days": 1,
+      "window_days": 30,
+      "usual_lead_minutes": -885,
+      "latest_lead_minutes": -885,
+      "last": {
+        "date": "2026-12-11",
+        "published_at": "2026-12-11T14:44:33+01:00",
+        "basis": "utility",
+        "lead_minutes": -885
+      },
+      "log": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/sources/days/grid-400d/publications.json"
+    }
+  ]
 }
