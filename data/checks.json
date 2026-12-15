@@ -165,7 +165,7 @@
         }
       ],
       "excluded": [],
-      "customerGroups": [
+      "products": [
         {
           "id": "standard",
           "name": "EKZ Energie Erneuerbar + EKZ Netz 400ST + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
@@ -253,7 +253,7 @@
         }
       ],
       "excluded": [],
-      "customerGroups": [
+      "products": [
         {
           "id": "standard",
           "name": "EKZ Energie Erneuerbar + EKZ Netz 400ST + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
