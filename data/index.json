@@ -20,7 +20,8 @@
         "tariff": "electricity-ekz-energie-dynamisch",
         "name": "EKZ Energie Dynamisch",
         "years": [
-          2026
+          2026,
+          2027
         ],
         "latest": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/tariffs/current/electricity-ekz-energie-dynamisch.json",
         "archive": "https://raw.githubusercontent.com/Strompreise-Schweiz/ekz-einsiedeln/main/data/tariffs/{year}/electricity-ekz-energie-dynamisch/{date}.json"
@@ -29,7 +30,8 @@
         "tariff": "grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7",
         "name": "EKZ Netz 400D + SDL, Stromreserve, Solidarisierte Kosten, Bundesabgaben",
         "years": [
-          2026
+          2026,
+          2027
         ],
         "latest": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/tariffs/current/grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7.json",
         "archive": "https://raw.githubusercontent.com/Strompreise-Schweiz/ekz-einsiedeln/main/data/tariffs/{year}/grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7/{date}.json"
@@ -43,15 +45,15 @@
       "tariffs": [
         "electricity-ekz-energie-dynamisch"
       ],
-      "days": 21,
+      "days": 22,
       "window_days": 30,
       "usual_lead_minutes": 369,
       "latest_lead_minutes": -842,
       "last": {
-        "date": "2026-12-31",
-        "published_at": "2026-12-30T17:50:59+01:00",
+        "date": "2027-01-01",
+        "published_at": "2026-12-31T17:53:26+01:00",
         "basis": "utility",
-        "lead_minutes": 369
+        "lead_minutes": 367
       },
       "log": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/sources/days/electricity-dynamic/publications.json"
     },
@@ -61,15 +63,15 @@
       "tariffs": [
         "grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7"
       ],
-      "days": 21,
+      "days": 22,
       "window_days": 30,
       "usual_lead_minutes": 369,
       "latest_lead_minutes": -885,
       "last": {
-        "date": "2026-12-31",
-        "published_at": "2026-12-30T17:51:00+01:00",
+        "date": "2027-01-01",
+        "published_at": "2026-12-31T17:53:32+01:00",
         "basis": "utility",
-        "lead_minutes": 369
+        "lead_minutes": 366
       },
       "log": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/sources/days/grid-400d/publications.json"
     }
