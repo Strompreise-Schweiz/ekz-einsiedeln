@@ -45,15 +45,15 @@
       "tariffs": [
         "electricity-ekz-energie-dynamisch"
       ],
-      "days": 23,
+      "days": 24,
       "window_days": 30,
       "usual_lead_minutes": 369,
       "latest_lead_minutes": -842,
       "last": {
-        "date": "2027-01-02",
-        "published_at": "2027-01-01T17:53:48+01:00",
+        "date": "2027-01-03",
+        "published_at": "2027-01-02T17:56:18+01:00",
         "basis": "utility",
-        "lead_minutes": 366
+        "lead_minutes": 364
       },
       "log": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/sources/days/electricity-dynamic/publications.json"
     },
@@ -63,15 +63,15 @@
       "tariffs": [
         "grid-ekz-netz-400d-sdl-stromreserve-solidarisierte-kosten-bundesa-ne7"
       ],
-      "days": 23,
+      "days": 24,
       "window_days": 30,
       "usual_lead_minutes": 369,
       "latest_lead_minutes": -885,
       "last": {
-        "date": "2027-01-02",
-        "published_at": "2027-01-01T17:53:49+01:00",
+        "date": "2027-01-03",
+        "published_at": "2027-01-02T17:56:19+01:00",
         "basis": "utility",
-        "lead_minutes": 366
+        "lead_minutes": 364
       },
       "log": "https://data.strompreise-schweiz.ch/ekz-einsiedeln/sources/days/grid-400d/publications.json"
     }
